@@ -1,0 +1,21 @@
+[package]
+name = "aegis-mm"
+version = "0.1.0"
+edition = "2021"
+authors = ["S Harshitha <23BAI0069>"]
+description = "Aegis-MM: Toxicity-Aware Fixed-Point Adversarial Market-Making Agent and Tournament Arena"
+license = "MIT"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+
+[lib]
+name = "aegis_mm"
+path = "src/lib.rs"
+
+[[bin]]
+name = "aegis-mm"
+path = "src/main.rs"

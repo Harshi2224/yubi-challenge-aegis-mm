@@ -1,0 +1,6 @@
+target/
+.git/
+reports/
+*.rs.bk
+.DS_Store
+Thumbs.db
