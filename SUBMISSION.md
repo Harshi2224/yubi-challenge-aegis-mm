@@ -1,9 +1,8 @@
 **Submission Header:** Problem 3 – Adversarial Market-Making Agent  
 **Candidate Name:** S Harshitha  
 **Institution & Roll Identifier:** Vellore Institute of Technology, VIT, Vellore | 23BAI0069  
-**GitHub Repository Link:** https://github.com/Harshi2224/yubi-challenge-aegis-mm.git
-**Target Commit Hash:** `413a468
-`
+**GitHub Repository Link:** https://github.com/Harshi2224/yubi-challenge-aegis-mm  
+**Target Commit Hash:** `413a468`
 
 ## 1. Problem Definition
 Automated market makers quote two-sided liquidity (`bid`/`ask`) to earn spread while controlling inventory risk. In adversarial venues, naive quoters suffer **adverse selection**: informed snipers pick off stale quotes after fundamental jumps, while Hawkes sweepers and spoofers trap makers in toxic inventory before dislocations. The goal is a deterministic, low-latency market maker maximizing risk-adjusted PnL across shifting regimes while enforcing strict inventory, non-crossing, and conservation invariants.
